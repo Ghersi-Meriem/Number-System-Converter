@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <form id="converterForm">
+      <label>Enter the number you want to convert</label>
+      <input type="text" id="numberInput" placeholder="Enter the number here" />
+      <label>Select its current base</label>
+      <select id="fromBaseSelect">
+        <option value="" disabled selected>Select the current base</option>
+        <option value="2">Binary (2)</option>
+        <option value="8">Octal (8)</option>
+        <option value="10">Decimal (10)</option>
+        <option value="16">Hexadecimal (16)</option>
+      </select>
+      <label>Select the target number</label>
+      <select id="toBaseSelect">
+        <option value="" disabled selected>Select the target base</option>
+
+        <option value="2">Binary (2)</option>
+        <option value="8">Octal (8)</option>
+        <option value="10">Decimal (10)</option>
+        <option value="16">Hexadecimal (16)</option>
+      </select>
+      <button type="submit">Convert</button>
+    </form>
+    <h2>The Result is ...</h2>
+
+    <h2 id="resultOutput"></h2>
+    <h1 id="message" style="color: #fd0505"></h1>
+    <script src="index.js"></script>
+  </body>
+</html>
